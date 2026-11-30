@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-server/
+build/
+.git/
+.vercel/
+.supabase/
+supabase/.temp/
+.env
+.env.*
+!.env.example
+.cache/
+.vite/
+tests/
+*.log
+*.tsbuildinfo

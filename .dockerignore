@@ -1,0 +1,24 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+dist-server/
+build/
+coverage/
+.cache/
+.vite/
+*.tsbuildinfo
+*.log
+
+# Version control & local CLI/deployment metadata
+.git/
+.github/
+.vercel/
+.supabase/
+supabase/.temp/
+.plugins/
+.opencode-skills/
+
+# Private environment files & secrets (NEVER include in Docker image context)
+.env
+.env.*
+!.env.example
